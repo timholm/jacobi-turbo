@@ -1,0 +1,12 @@
+# jacobi-turbo
+
+> Jacobi speculative decoding accelerator implementing SJD-PAC for ~3.8x lossless speedup on autoregressive text-to-image models.
+
+## Docs
+
+- [README](README.md): Overview, install, usage, API reference
+- [SPEC](SPEC.md): Original requirements and design
+- [jacobi_turbo.py](jacobi_turbo.py): Core library — protocols, config, entropy helpers, acceptance logic, JacobiState, DecodingStats, and JacobiTurbo accelerator
+- [test_jacobi_turbo.py](test_jacobi_turbo.py): Tests with mock models covering entropy, acceptance, decoding, proactive drafting, adaptive continuation, and edge cases
+- [pyproject.toml](pyproject.toml): Project metadata and build configuration
+- [Makefile](Makefile): Build and test commands
